@@ -13,7 +13,7 @@ Deep Learning lab assignment. A PyTorch re-implementation of:
 
 ## What is implemented
 
-- **Dataset:** BanglaLekha-Isolated (84 classes), downloaded from [Mendeley Data](https://data.mendeley.com/datasets/hf6sf8zrkc/2). A stratified 50% subset is used, split 72% / 18% / 10% (train / val / test).
+- **Dataset:** BanglaLekha-Isolated (84 classes), downloaded from https://data.mendeley.com/datasets/hf6sf8zrkc/2. A stratified 50% subset is used, split 72% / 18% / 10% (train / val / test).
 - **Preprocessing (from the paper):** morphological opening on one class and closing on the other for 8 pairs of similar characters (5×5 kernel, 1 iteration), resize to 80×80, min-max normalization, augmentation (zoom 0.2, shift 0.1).
 - **Model (Fig. 2 of the paper):** CNN with residual blocks, Efficient Channel Attention (ECA), upsampling and feature concatenation, global average pooling and dense layers.
 - **Training:** Adam (lr 1e-4), batch size 32, L1 on the dense layer, 30 epochs.
